@@ -1,0 +1,40 @@
+{
+ "skill": "c088a724.33a4c566",
+ "harness": "1.1",
+ "name": "追番新集",
+ "prompt": "也做 iPhone 小工具：從 Google Sheets 的追番表（larry 分頁）讀資料，顯示在追幾部、這週哪幾部有新集數。每部要能自己點 +1（看完一集），跟追番 App 一樣到最新一集就停，寫回目前進度和最後更新時間。",
+ "look": {
+  "level": 3,
+  "style": "Release day badges",
+  "idea": "這週有幾部有新集，哪天更新",
+  "hero": "這週有新集的部數，在追部數在下面",
+  "archetype": "color-coded list",
+  "palette": "near-black #09090B, dark well #1B1B20, indigo #4F46E5 badges, light indigo #818CF8 hero, off-white ink",
+  "type": "default, hero bold, names semibold"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Google Sheets",
+  "tools": [
+   "get_values",
+   "update_values"
+  ],
+  "reads": [
+   "get_values"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
