@@ -27,7 +27,7 @@
 
 ## 安裝
 
-- Mac：在 Claude 桌面 App 裡打開這個 artifact，頁面上會出現「安裝成 Mac App」。
+- Mac：更新到最新版的 Claude 桌面 App（Mac 或 Windows，測試版功能），打開這個 artifact，從分享選單選「Install as app」。iPhone 不能安裝成 App。
 - iPhone：在 Claude App 打開小工具的 artifact，照畫面加到主畫面。
 
 ## 注意
